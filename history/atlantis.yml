@@ -1,7 +1,7 @@
 url: https://atlantis.mtaha.dev/events
-status: up
-code: 405
-responseTime: 541
-lastUpdated: 2026-12-06T03:36:22.245Z
+status: down
+code: 503
+responseTime: 389
+lastUpdated: 2026-12-06T17:26:07.080Z
 startTime: 2026-04-12T17:08:34.657Z
 generator: Upptime <https://github.com/upptime/upptime>
